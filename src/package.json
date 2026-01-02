@@ -1,0 +1,26 @@
+﻿{
+  "name": "circuitai-complete",
+  "version": "1.0.0",
+  "description": "سیستم کامل تعمیرات هوشمند هوش مصنوعی",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down",
+    "db:migrate": "node scripts/migrate.js"
+  },
+  "keywords": [
+    "ai",
+    "repair",
+    "electronics",
+    "iot",
+    "schematic"
+  ],
+  "author": "faridfazayeli",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/faridfazayeli/CircuitAI-Complete.git"
+  }
+}
